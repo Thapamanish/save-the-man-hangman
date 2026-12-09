@@ -1,13 +1,20 @@
-# Save the Man
+# Save the Man · React Hangman
 
-A Hangman-style word guessing game built to practice React. The project uses a class component to track game state and an on-screen keyboard to accept guesses.
+**Status** · Archived React learning project.
 
-## How to play
+Guess a letter using the on-screen keyboard. Correct guesses reveal matching letters. The drawing and wrong-guess counter advance after a miss. You have six misses before the answer is revealed. Choose **Restart** for another word.
 
-Click a letter to guess it. Correct guesses reveal matching letters. A wrong guess updates the drawing and the wrong-guess counter. Reveal the whole word to win, or see the answer after six wrong guesses. Choose **Restart** to play with a new word.
+![The original Hangman interface showing one revealed letter, the on-screen keyboard, and the Restart button](docs/gameplay.jpg)
 
-The [game component](src/Hangman.js) handles guesses and rounds, and [the word list](src/words.js) supplies random words.
+[Hangman.js](src/Hangman.js) manages the round state and [words.js](src/words.js) supplies random words.
 
-## Historical local setup
+## Build the preserved version
 
-The original React 16 project used `npm install` followed by `npm start`. The build and browser gameplay have not been retested on current Node.js.
+The original React build passed on Node.js 16.20.2 with its checked-in lockfile. The screenshot is from that build after a letter guess.
+
+```sh
+npm ci
+npm run build
+```
+
+The build is written to `build/`.
